@@ -5,9 +5,6 @@ public class User {
   private int age;
   private Optional<Long> phone;
   private Optional<String> email;
-  public User(String name, int age) {
-    this.name = name;
-    this.age = age;
 }
 ```
 ```java
