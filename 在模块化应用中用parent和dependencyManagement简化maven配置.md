@@ -1,0 +1,4 @@
+分两步：
+
+1. 在工程的根pom中配置dependencyManagement和pluginManagement，处理好版本号和排重。
+2. 在具体的模块中用parent引用根pom，然后在dependencies和plugins中无需指定版本号（由于parent的引入，间接使用了根pom中定义的版本号）。
